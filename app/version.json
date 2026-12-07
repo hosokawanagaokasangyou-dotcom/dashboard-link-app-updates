@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "package_type": "exe",
+  "asset_name": "DashboardLinkAppSetup.exe",
+  "installer": "DashboardLinkAppSetup.exe",
+  "download_url": "https://github.com/hosokawanagaokasangyou-dotcom/dashboard-link-app-updates/releases/download/v1.0.0/DashboardLinkAppSetup.exe",
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/dashboard-link-app-updates/releases/download/v1.0.0/DashboardLinkAppSetup.exe",
+  "sha256": "2847a1c9326b3948e5e6745e82888d4c5d5fe6494594e9ce8bdceb5fe8893f0c",
+  "size_bytes": 42528740,
+  "notes": "初回リリース: C:/H: ダッシュボード自動スキャン・ローカルHTTP配信・ドラッグ＆ドロップ並び替え・自動アップデート対応",
+  "published_at": "2026-12-07T05:18:40Z"
+}
