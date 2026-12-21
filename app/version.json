@@ -1,13 +1,13 @@
 {
-  "version": "1.0.2",
-  "tag": "v1.0.2",
+  "version": "1.0.3",
+  "tag": "v1.0.3",
   "package_type": "exe",
   "asset_name": "DashboardLinkAppSetup.exe",
   "installer": "DashboardLinkAppSetup.exe",
-  "download_url": "https://github.com/hosokawanagaokasangyou-dotcom/dashboard-link-app-updates/releases/download/v1.0.2/DashboardLinkAppSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/dashboard-link-app-updates/releases/download/v1.0.2/DashboardLinkAppSetup.exe",
-  "sha256": "3c2d7a17c34f9cebe1bf9395bd31a2bb090fea28cd4c45b318b8eb4f7cedd601",
-  "size_bytes": 42544043,
-  "notes": "・編集画面で自動スキャン項目を含むすべての項目の対象パス/URLを編集・ファイル参照できるように対応\n・既定のHTML起動方式を file:// 直接起動に変更（127.0.0.1 ローカルHTTPは必要時に個別指定可能）\n・パス貼り付け時の両端引用符の自動除去と、対象パス変更時の派生パス情報同期を改善",
-  "published_at": "2026-12-21T00:53:18Z"
+  "download_url": "https://github.com/hosokawanagaokasangyou-dotcom/dashboard-link-app-updates/releases/download/v1.0.3/DashboardLinkAppSetup.exe",
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/dashboard-link-app-updates/releases/download/v1.0.3/DashboardLinkAppSetup.exe",
+  "sha256": "5d14d61d48a876c026a338182f89fd20ec910feb1b0b3b5dc4be0243bbcf10aa",
+  "size_bytes": 42533752,
+  "notes": "・ダッシュボードおよびURLを既定で Google Chrome で開くように変更（Chrome 未導入時は Windows 既定ブラウザへ自動フォールバック）\n・設定画面に「使用するブラウザ」選択（Google Chrome / Windows 既定 / Microsoft Edge）を追加",
+  "published_at": "2026-12-21T01:08:20Z"
 }
